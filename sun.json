@@ -1,0 +1,382 @@
+{
+  "id": "sun-lchoshen",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@lchoshen Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_f8324bfd0877",
+    "display_name": "lchoshen",
+    "user_id": "@lchoshen",
+    "description": "Community Archive-derived proof-of-search sun for @lchoshen.",
+    "document_count": 7962,
+    "word_count": 205396,
+    "active_days": 1288,
+    "emissions": [
+      "Yoavgo",
+      "Models",
+      "Paper",
+      "Don",
+      "Work",
+      "Know"
+    ],
+    "generated_at": "2026-06-27T16:25:47.374952+00:00",
+    "color": "#f59e0b",
+    "mass": 12.233
+  },
+  "planets": [
+    {
+      "id": "planet_9e8370469759",
+      "name": "Yoavgo",
+      "summary": "Archive cluster around yoavgo: 5964 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "yoavgo",
+        "well",
+        "other",
+        "data",
+        "only"
+      ],
+      "artifacts": [
+        {
+          "id": "art_4d35387bcc81",
+          "title": "Yoavgo receipt from 2022-03-21",
+          "excerpt": "During training, your loss goes up and down up and down up and down.\n\nBut how would it go if you magically went in a straight line \nfrom init to learnt position?\n\nApparently smoothly down!\n\nOn the surprising Linear Interpolation:\n#scientivism #deepRead #MachineLearning https://t.co/WsrZFH4hBD",
+          "source_document_id": "1505931491402035206",
+          "timestamp": "2022-03-21T15:37:01+00:00",
+          "url": "https://x.com/lchoshen/status/1505931491402035206",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yoavgo, well, other, data."
+        },
+        {
+          "id": "art_0e3e5b47810b",
+          "title": "Yoavgo receipt from 2024-02-15",
+          "excerpt": "DoRA explores the magnitude and direction and\nsurpasses LoRA quite significantly\n\nThis is done with an empirical finding that I can't wrap my head around\n@NVIDIAAI \nhttps://t.co/jjNUPT4luT\n@nbasyl_tw @chienyi_wang @yin_hongxu @PavloMolchanov @CMHungSteven https://t.co/j7aFPQ3FgE",
+          "source_document_id": "1758257033521057984",
+          "timestamp": "2024-02-15T22:28:38+00:00",
+          "url": "https://x.com/lchoshen/status/1758257033521057984",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yoavgo, well, other, data."
+        },
+        {
+          "id": "art_745c712162bb",
+          "title": "Yoavgo receipt from 2022-10-26",
+          "excerpt": "Is data really important for pretraining?\nCould we just pretrain on 1 picture? Only synthetic text? Fractals?\nA 🧵 summing the image and text papers that do just that.\nand they all have a similar conclusion🤔 https://t.co/7IReszvCh9",
+          "source_document_id": "1585165204962177024",
+          "timestamp": "2022-10-26T07:03:30+00:00",
+          "url": "https://x.com/lchoshen/status/1585165204962177024",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yoavgo, well, other, data."
+        },
+        {
+          "id": "art_92216a6a2e18",
+          "title": "Yoavgo receipt from 2024-02-21",
+          "excerpt": "How ICL 𝘦𝘮𝘦𝘳𝘨𝘦𝘴 from unsupervised data?\n𝘐𝘵 𝘭𝘦𝘢𝘳𝘯𝘴 𝘧𝘳𝘰𝘮 parallel phrases\n\nAfter deleting parallel parts the ICL ability was reduced by 51% deleting random words - only 2%\n\n🧵\n@yanda_chen_ @henryzhao4321 @Zhou_Yu_AI @hhexiy \n@columbianlp\nhttps://t.co/if4e6RE7oA https://t.co/oc2NSyZs7n",
+          "source_document_id": "1760315778400735623",
+          "timestamp": "2024-02-21T14:49:21+00:00",
+          "url": "https://x.com/lchoshen/status/1760315778400735623",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: yoavgo, well, other, data."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_d9c91db11560",
+      "proof_score": 1,
+      "mass": 35.569,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_b9c54c684e7c",
+      "name": "Models",
+      "summary": "Archive cluster around models: 489 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "models",
+        "model",
+        "better",
+        "different",
+        "data"
+      ],
+      "artifacts": [
+        {
+          "id": "art_d1bd3b90b1a1",
+          "title": "Models receipt from 2022-11-02",
+          "excerpt": "I don’t train from scratch, I use RoBERTa🧐\nWait…\nWhy not cross-encoder/stsb-roberta?facebook/muppet-roberta?\n\nWe automatically identify the best models on 🤗(periodically)\n\nJust pick the best one\nand finetune on your task\n\nhttps://t.co/TO92t2hl2a\nhttps://t.co/Y5FKjfEZk1",
+          "source_document_id": "1587755377764057088",
+          "timestamp": "2022-11-02T10:35:55+00:00",
+          "url": "https://x.com/lchoshen/status/1587755377764057088",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: models, model, better, different."
+        },
+        {
+          "id": "art_46c741e82a4f",
+          "title": "Models receipt from 2023-06-25",
+          "excerpt": "Zip it: Fuse models with themselves first\n\nMerge models trained on different tasks by correlations between activations\n\nhttps://t.co/LvQt11hZQa\nGeorge Stoica @dbolya @BjornerJakob Taylor Hearn @judyfhoffman \n@gtcomputing  \n#deepRead https://t.co/CuwkE69w80",
+          "source_document_id": "1672906425033523200",
+          "timestamp": "2023-06-25T09:55:47+00:00",
+          "url": "https://x.com/lchoshen/status/1672906425033523200",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: models, model, better, different."
+        },
+        {
+          "id": "art_35b4b57d6d2c",
+          "title": "Models receipt from 2022-04-11",
+          "excerpt": "Recycling Finetuned models, it works!\n\nFinetuned models lie everywhere, \nthere must be a way to use the data and compute invested in them. \n\nApparently averaging their weights is such a method.\n\n3 papers &amp; A🧵 \n\nhttps://t.co/c8YIYzssT0 https://t.co/oYMVjEpk7V",
+          "source_document_id": "1513445649890615297",
+          "timestamp": "2022-04-11T09:15:36+00:00",
+          "url": "https://x.com/lchoshen/status/1513445649890615297",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: models, model, better, different."
+        },
+        {
+          "id": "art_5200c37cbf3c",
+          "title": "Models receipt from 2023-06-21",
+          "excerpt": "Predictions throughout training, hyperparams and architectures are yet again shown to be on \n\na small manifold\n\nwhich means models learn their classifications outputs similarly\nhttps://t.co/8iQ3qTY2Gp\nMao ... @pratikac\n#MachineLearning #enough2skim https://t.co/SfN8CIWsqv",
+          "source_document_id": "1671504993978036224",
+          "timestamp": "2023-06-21T13:07:00+00:00",
+          "url": "https://x.com/lchoshen/status/1671504993978036224",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: models, model, better, different."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_24cc7907be84",
+      "proof_score": 0.969,
+      "mass": 29.183,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_932197444b09",
+      "name": "Paper",
+      "summary": "Archive cluster around paper: 475 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "paper",
+        "read",
+        "work",
+        "should",
+        "new"
+      ],
+      "artifacts": [
+        {
+          "id": "art_45dac89b0b04",
+          "title": "Paper receipt from 2022-12-29",
+          "excerpt": "Pretraining with 1 GPU and 1 day\n\nThis paper is a HUGE list of all the tricks you could think of and \nwhat works to make training efficient given 1 GPU and 1 day\n\nhttps://t.co/ODJ00lpuD8\n@jonasgeiping @tomgoldsteincs",
+          "source_document_id": "1608480700789043200",
+          "timestamp": "2022-12-29T15:10:57+00:00",
+          "url": "https://x.com/lchoshen/status/1608480700789043200",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: paper, read, work, should."
+        },
+        {
+          "id": "art_22f82422d1a1",
+          "title": "Paper receipt from 2022-08-08",
+          "excerpt": "LLMs would never acquire meaning. \nOr, perhaps they already have?\n\nAn opinionated review of LMs current state and their ability to capture meaning\n\na scholarly-philosophical paper by who if not\n@spiantado @FelixHill84 \nhttps://t.co/j5vy80wN7X",
+          "source_document_id": "1556645054130933761",
+          "timestamp": "2022-08-08T14:14:36+00:00",
+          "url": "https://x.com/lchoshen/status/1556645054130933761",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: paper, read, work, should."
+        },
+        {
+          "id": "art_a7e9acc95d3e",
+          "title": "Paper receipt from 2023-07-11",
+          "excerpt": "See the sheer joy of my collaborators at #ACL2023 🤩\nDissentQA \nwon best Paper AC award\n\nThis is a happy outcome of the fruitful collaboration with a group of wonderfully friendly people\n\nhttps://t.co/Jh3nOcCSh5\n\n@EllaNeeman\n@OHonovich\n@roeeaharoni\n@AbendOmri\n&amp;Szpektor\n\nDetails: https://t.co/vVju2wFDVx",
+          "source_document_id": "1678736390987694081",
+          "timestamp": "2023-07-11T12:01:59+00:00",
+          "url": "https://x.com/lchoshen/status/1678736390987694081",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: paper, read, work, should."
+        },
+        {
+          "id": "art_faa84e600a37",
+          "title": "Paper receipt from 2022-12-12",
+          "excerpt": "I can't understand how this paper is so overlooked\n\nHuman annotation was a dreadful thing to me all my PhD, costly, cumbersome, requires my constant supervision\nthis is a game changer (and its not even mine...)\nBut generalized reranking get's double the PR...\n#scientivism https://t.co/g4Udbv8VS8",
+          "source_document_id": "1602154691953041409",
+          "timestamp": "2022-12-12T04:13:39+00:00",
+          "url": "https://x.com/lchoshen/status/1602154691953041409",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: paper, read, work, should."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_9822ecddabe2",
+      "proof_score": 0.967,
+      "mass": 28.721,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_09eac76eedc0",
+      "name": "Don",
+      "summary": "Archive cluster around don: 404 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "don",
+        "know",
+        "want",
+        "something",
+        "think"
+      ],
+      "artifacts": [
+        {
+          "id": "art_bde113c4c848",
+          "title": "Don receipt from 2024-09-05",
+          "excerpt": "Human feedback is critical for aligning LLMs, so why don’t we collect it in the open ecosystem?🧐\nWe (15 orgs) gathered the key issues and next steps.\nEnvisioning\na community-driven feedback platform, like Wikipedia\n\nhttps://t.co/ifseBuEwHd\n🧵 https://t.co/d6UWfiTPuo",
+          "source_document_id": "1831708316982231235",
+          "timestamp": "2024-09-05T14:57:48+00:00",
+          "url": "https://x.com/lchoshen/status/1831708316982231235",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        },
+        {
+          "id": "art_8ea62e1ed2a3",
+          "title": "Don receipt from 2022-04-27",
+          "excerpt": "Massive multitask is still great.\n\nBut, if you don't want a general solution and just care about one task. A good choice of (similar?) tasks might be +- as good\n\n@vishakh_pk @leonard_lausen @migballesteros @szha_ @hhexiy @karypis\n \nhttps://t.co/6dlA1oj9Em https://t.co/h6SxJhrxmE",
+          "source_document_id": "1519231673501638656",
+          "timestamp": "2022-04-27T08:27:11+00:00",
+          "url": "https://x.com/lchoshen/status/1519231673501638656",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        },
+        {
+          "id": "art_cbfdc57ec835",
+          "title": "Don receipt from 2021-12-08",
+          "excerpt": "raceBERT -- A Transformer-based Model for Predicting Race from Names\n\nWhat ethical motivation could this have? \n\n@prasanna_parasu\nhttps://t.co/9spOrFd7sC\n(Yes, to find if there is bias, I don't buy this one)",
+          "source_document_id": "1468528741362012162",
+          "timestamp": "2021-12-08T10:31:50+00:00",
+          "url": "https://x.com/lchoshen/status/1468528741362012162",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        },
+        {
+          "id": "art_3616f499f4e7",
+          "title": "Don receipt from 2024-03-01",
+          "excerpt": "New efficient eval results from\n@ChantalShaib @barrowjoseph @alexafay @byron_c_wallace @ani_nenkova\n\n1. A few examples are enough for Human preference to be clear, automatic metrics also don't need too many\n2. Context may change which model is preferred\n\nhttps://t.co/2JB9QxY3yK https://t.co/sKPhOpQo6D",
+          "source_document_id": "1763608251927855143",
+          "timestamp": "2024-03-01T16:52:28+00:00",
+          "url": "https://x.com/lchoshen/status/1763608251927855143",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: don, know, want, something."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_6a9e6e11238f",
+      "proof_score": 0.95,
+      "mass": 28.559,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_f61b40704aa7",
+      "name": "Work",
+      "summary": "Archive cluster around work: 369 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "work",
+        "other",
+        "really",
+        "great",
+        "something"
+      ],
+      "artifacts": [
+        {
+          "id": "art_8dd8acbb0d4c",
+          "title": "Work receipt from 2022-05-09",
+          "excerpt": "Why does MixUp doesn't work in NLP?\nIn other fields, it does work, right? https://t.co/Wmj5qA93Cd",
+          "source_document_id": "1523625544969252864",
+          "timestamp": "2022-05-09T11:26:52+00:00",
+          "url": "https://x.com/lchoshen/status/1523625544969252864",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, other, really, great."
+        },
+        {
+          "id": "art_5eb48d750b77",
+          "title": "Work receipt from 2021-09-14",
+          "excerpt": "LMs learn generalizations in the same order (which?).\n\nSame acquisition of grammatical phenomena capabilities,\nregardless of data, seed, architecture.\n\nHumbly, fascinating work with @saksheli Weinhsall @AbendOmri\nhttps://t.co/uBxI3BlvNl\n#NLProc #MachineLearning #deepRead\n1/n https://t.co/v4AXBcVLxe",
+          "source_document_id": "1437729452935557122",
+          "timestamp": "2021-09-14T10:46:27+00:00",
+          "url": "https://x.com/lchoshen/status/1437729452935557122",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, other, really, great."
+        },
+        {
+          "id": "art_1215481ef6aa",
+          "title": "Work receipt from 2021-12-18",
+          "excerpt": "Learning to rerank without reranking.\n\nReranking beam search (BSR) is often useful but costly, this work mimics the behavior without the need for large beam and slow inference. (caveats below)\n\n@yzpang97 @hhexiy @kchonyc\nhttps://t.co/HoNNhIyz8r",
+          "source_document_id": "1472131614939533314",
+          "timestamp": "2021-12-18T09:08:22+00:00",
+          "url": "https://x.com/lchoshen/status/1472131614939533314",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, other, really, great."
+        },
+        {
+          "id": "art_e29b8898de7c",
+          "title": "Work receipt from 2024-04-26",
+          "excerpt": "We continually work on -Continual learning-\nthe thing is that we have catastrophic forgetting and keep reinventing methods\nThis, or just delving into a new field is what makes surveys so important.\nI won't summarize a survey, just go read it...\nhttps://t.co/I6K4F0XXKl https://t.co/cTsJvqrusx",
+          "source_document_id": "1783854037235855511",
+          "timestamp": "2024-04-26T13:41:59+00:00",
+          "url": "https://x.com/lchoshen/status/1783854037235855511",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: work, other, really, great."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_09f459d276a5",
+      "proof_score": 0.941,
+      "mass": 28.011,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_8d743cd18cd1",
+      "name": "Know",
+      "summary": "Archive cluster around know: 261 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "know",
+        "right",
+        "other",
+        "only",
+        "better"
+      ],
+      "artifacts": [
+        {
+          "id": "art_62c79dba9229",
+          "title": "Know receipt from 2023-02-09",
+          "excerpt": "Theory of Mind emerged in GPT\nChildren get it at 9yo\n\nNo, it doesn't read minds (yet) but,\nIt can empathize and imagine what you know \nseparately from what it or others knows\n\nhttps://t.co/d3FcjZJoEx\nCode&amp;data: https://t.co/ah23TS5HIB\n@Stanford @stanfordnlp @michalkosinski",
+          "source_document_id": "1623575423652139015",
+          "timestamp": "2023-02-09T06:52:00+00:00",
+          "url": "https://x.com/lchoshen/status/1623575423652139015",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, right, other, only."
+        },
+        {
+          "id": "art_79ce8b0daead",
+          "title": "Know receipt from 2022-11-14",
+          "excerpt": "What do we know about using a fine-tuned model rather than the pretrained\nThey are sometimes much better, but what else?\n\nA story of great #scientivism hypotheses and their rejections\n\nThe story of a field\nSurvey 🧵 https://t.co/jV3XaZk0sm",
+          "source_document_id": "1592117811337379842",
+          "timestamp": "2022-11-14T11:30:40+00:00",
+          "url": "https://x.com/lchoshen/status/1592117811337379842",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, right, other, only."
+        },
+        {
+          "id": "art_c7fb2e2d6245",
+          "title": "Know receipt from 2023-12-08",
+          "excerpt": "👶BabyLM will be back, but what did we learn? \nthe best papers from this year🍼\n\nWe know one mechanism that learns from 100M words (us), what are the main boosts to reach this in an LLM?\n\n#EMNLP #babyLM https://t.co/nVTMd1v7vL",
+          "source_document_id": "1732938491045245101",
+          "timestamp": "2023-12-08T01:41:47+00:00",
+          "url": "https://x.com/lchoshen/status/1732938491045245101",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, right, other, only."
+        },
+        {
+          "id": "art_f162933e59ab",
+          "title": "Know receipt from 2023-10-09",
+          "excerpt": "I am sad &amp; will not brag about X #EMNLP2023 papers accepted\n\nDo you know how many (children) got kidnapped? Massacred by Hamas' Army going house by house? \nI will not share about it, except on this thread\nBut silence? Silence was too much, too little\n\nYour comments go there👇",
+          "source_document_id": "1711354321160307046",
+          "timestamp": "2023-10-09T12:14:00+00:00",
+          "url": "https://x.com/lchoshen/status/1711354321160307046",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: know, right, other, only."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_93429f2358cf",
+      "proof_score": 0.907,
+      "mass": 27.073,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
